@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <h1>To-Do List App</h1>
+
+            <form class="input-area">
+                <input type="text" id="task-input" placeholder="Masukkan tugas baru...">
+                <button type="submit" id="add-task-button">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </form>
+
+            <div class="stat-container">
+                <div class="details">
+                    <h3>Progress</h3>
+                    <div class="progress-bar">
+                        <div class="progress" id="progress"></div>
+                    </div>
+                </div>
+                <div class="numbers" id="numbers">0/0</div>
+            </div>
+
+            <div class="todos-container">
+                <ul id="task-list">
+                    </ul>
+                
+                <div id="empty-state-content" style="text-align: center; display: none;"> 
+                    <i class="fas fa-clipboard-list fa-5x" style="color: #948b79; opacity: 0.7;"></i>
+                    <p style="color: #948b79; opacity: 0.7; font-size: 1.2rem; margin-top: 15px;">Daftar tugas kosong!</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
